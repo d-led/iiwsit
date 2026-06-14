@@ -43,7 +43,7 @@
     "@vitest/ui": "^4.0.15",
     "cypress": "^15.7.1",
     "cypress-multi-reporters": "^2.0.5",
-    "cypress-vite": "^1.8.0",
+    "cypress-vite": "^1.10.1",
     "daisyui": "^5.5.8",
     "mocha-junit-reporter": "^2.2.1",
     "postcss": "^8.5.12",
@@ -51,7 +51,7 @@
     "serve": "^14.2.5",
     "tailwindcss": "^4.1.17",
     "typescript": "^5.9.3",
-    "vite": "^7.3.2",
+    "vite": "^8.0.16",
     "vitest": "^4.0.15"
   }
 }
